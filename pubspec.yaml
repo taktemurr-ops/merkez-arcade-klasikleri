@@ -18,279 +18,279 @@ dependencies:
   oyun_yilan:
     git:
       url: https://github.com/taktemurr-ops/oyun-yilan
-      ref: ff6e932537bbfe96f272969e0dfd23181c8ff6eb
+      ref: bbfd1b2eca2f945339904634b44cea3879005493
   oyun_tugla_kirma:
     git:
       url: https://github.com/taktemurr-ops/oyun-tugla-kirma
-      ref: 218eb4743966ed9cec5dcb33ac8900be23c534ad
+      ref: 10a79f92243016ead1622c2563920f915821ac8c
   oyun_uzay_atisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-uzay-atisi
-      ref: 82ed15d0f15abcfdb02226748a44cfb4d66ab7fd
+      ref: 695954eacc52a23497727ccedd5bc41f6025ef02
   oyun_uzay_istilacilari:
     git:
       url: https://github.com/taktemurr-ops/oyun-uzay-istilacilari
-      ref: 067c76d70185301a5bdb18702a2d149428182148
+      ref: 90579c1faca2b093bae11506a7ba0c8cc60c937e
   oyun_asteroit:
     git:
       url: https://github.com/taktemurr-ops/oyun-asteroit
-      ref: 744255ab15641ed951051fde79a389a443abf70c
+      ref: 0e65f56d472ea7a57ed484b910d66d57156731c5
   oyun_raket_duellosu:
     git:
       url: https://github.com/taktemurr-ops/oyun-raket-duellosu
-      ref: 4bbe75f5b0bb3ae0dba66fcad984542699d208fd
+      ref: 4229b51a6297650219f37b73fbd515696b28cb32
   oyun_labirent_kovalamaca:
     git:
       url: https://github.com/taktemurr-ops/oyun-labirent-kovalamaca
-      ref: 47a6c36362c5f20e53d3afcd14a45e0687d99dfe
+      ref: d5525ceb6da138d0a0f1c3580fbac74386718044
   oyun_kirkayak:
     git:
       url: https://github.com/taktemurr-ops/oyun-kirkayak
-      ref: 27832da6293334c8c56b397bf0dd8876974ec614
+      ref: b3c06a5a7996b7258e01ca8b24c33fa81e7e63a8
   oyun_fuze_savunmasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-fuze-savunmasi
-      ref: 53ccc2c3cc56559fe16d72f87bbbef4c748743c6
+      ref: 18403c7770f0998fee05294082da7c7025276a78
   oyun_tank_savasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-tank-savasi
-      ref: a17f37ad4fb4e763f5487349fdeb9dd5d9547bf3
+      ref: ad0a15235ee356945eb20b295c0d8293c233b760
   oyun_mermi_yagmuru:
     git:
       url: https://github.com/taktemurr-ops/oyun-mermi-yagmuru
-      ref: b71a0c69b36bc35194fbbcea33a89325fe344d18
+      ref: 2175425901835d6a192af77fffbdd32945438c12
   oyun_pinbol:
     git:
       url: https://github.com/taktemurr-ops/oyun-pinbol
-      ref: d83fb4bc6ce4cde6e6d087a97fb203aa46c6541c
+      ref: bb4253860e9d9860b42ec0e3d6651ce9db646fe7
   oyun_sonsuz_kosu:
     git:
       url: https://github.com/taktemurr-ops/oyun-sonsuz-kosu
-      ref: 4efdf595751b8e983cf55fb13c7655f3b8d94225
+      ref: ac63da2597707ea16d72c02a31e137afc34e7159
   oyun_dinozor_kosusu:
     git:
       url: https://github.com/taktemurr-ops/oyun-dinozor-kosusu
-      ref: ca4661579a6e8ac6e0957042d7c752e80a2b99a5
+      ref: 2215f4493367a91f7fafa21ce39c1ed76c504704
   oyun_kaykay_sorf_kosusu:
     git:
       url: https://github.com/taktemurr-ops/oyun-kaykay-sorf-kosusu
-      ref: 392b14673a93f9084da4c45e5b7e7e2d1ab2410c
+      ref: 967fa1a41e8b907676987fcf6bc58c5dc112220f
   oyun_sonsuz_ziplama:
     git:
       url: https://github.com/taktemurr-ops/oyun-sonsuz-ziplama
-      ref: c2cccffbd91ddf709d9ccda38b095741c4539856
+      ref: ebb4418b332801560fc306c2a3e18f340134fa39
   oyun_kanat_cirpma:
     git:
       url: https://github.com/taktemurr-ops/oyun-kanat-cirpma
-      ref: 6e88d91354e0e88aa135d6f6e7942b757772e1f7
+      ref: 884a8688452f1ba716dd654db592bdf67542e129
   oyun_kagit_ucak_suzulme:
     git:
       url: https://github.com/taktemurr-ops/oyun-kagit-ucak-suzulme
-      ref: 00d15bc7905809ceee3f631b5d570cfb9f4b9b5e
+      ref: 1e2b1ef76cae0505c89919f727b7eb07ef14e724
   oyun_platform_oyunu:
     git:
       url: https://github.com/taktemurr-ops/oyun-platform-oyunu
-      ref: 93d8b7504bbafd20173fa51c1c45a7453bbd412a
+      ref: 08dd9cd9ff588bb342146020765c4702fc3466ef
   oyun_kos_ve_ates_et:
     git:
       url: https://github.com/taktemurr-ops/oyun-kos-ve-ates-et
-      ref: 17e0d39bc3ee32f8c3f80e51402d45d2e23bf07b
+      ref: 5110113a060afb9c05c8f8accae230e55ce497d9
   oyun_yol_gecme:
     git:
       url: https://github.com/taktemurr-ops/oyun-yol-gecme
-      ref: 2372fd6cf6b907a46c13088c50dbdb665270ed3f
+      ref: ba5033416c9b1147220b909ec66f0c4b8b55594c
   oyun_kayak_slalom:
     git:
       url: https://github.com/taktemurr-ops/oyun-kayak-slalom
-      ref: c3e3e432871df7afc0e79862cf577c24bd145395
+      ref: 1168d24a12d683661a15018f93cff338d92a1aa7
   oyun_helezon_dusus:
     git:
       url: https://github.com/taktemurr-ops/oyun-helezon-dusus
-      ref: a3b261bfaeecdddbf3e77f01e2740f5acf421a44
+      ref: 591eb9ab4ebfe2113a2d7399bee8b5bb9c5ffd0b
   oyun_renk_gecisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-renk-gecisi
-      ref: fa5c431c3e28f9ac179d421296d7572f915beba1
+      ref: 61c2d5fffdeeb83f217c83d60c13c7a488e6fc36
   oyun_mini_golf:
     git:
       url: https://github.com/taktemurr-ops/oyun-mini-golf
-      ref: 6505b15775abda79e89d326910f65ffacf38f91f
+      ref: d4adcd9f148dd44732515a9ef7e175dfda568471
   oyun_bowling:
     git:
       url: https://github.com/taktemurr-ops/oyun-bowling
-      ref: 881017431e0fa0e82a2148cfb1ad630aee341cfc
+      ref: a2069cd0d9ae1c4ba58ccc20513218142bc2c72c
   oyun_basketbol_atisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-basketbol-atisi
-      ref: 410b19686feb55972f4e69e0e666ab44983ff88f
+      ref: 5435cb041ba1a5a52d475d6de2f951045a5151f0
   oyun_penalti_atisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-penalti-atisi
-      ref: d19ad131768497eadb2943728c11901b5cd38e84
+      ref: 9e7e9dcfa5b98c1dfb234ab4c3efde7549848a26
   oyun_dart:
     git:
       url: https://github.com/taktemurr-ops/oyun-dart
-      ref: a2e0ab24971ce9fe515cc86ab19692c0b5fd841e
+      ref: da4c3217c2733954e84db2983b7c9d17284af5bd
   oyun_okculuk:
     git:
       url: https://github.com/taktemurr-ops/oyun-okculuk
-      ref: d6223b8271536bfa62b6f4a7653a29a575efa039
+      ref: dbd62cd92d8fa0f676c7c0f7f090147910eadb52
   oyun_parmak_futbolu:
     git:
       url: https://github.com/taktemurr-ops/oyun-parmak-futbolu
-      ref: d13a4103f23b4fc71c18cf17de9f1e5605026aa2
+      ref: e86d187a7c3a24db04ccde3c69ce86ff10bdf2ef
   oyun_tenis:
     git:
       url: https://github.com/taktemurr-ops/oyun-tenis
-      ref: df7843b655b64323d959d84c035c0a16294c35d5
+      ref: 75ad3e7f539831a39eea5bba498fb8f596be493b
   oyun_voleybol:
     git:
       url: https://github.com/taktemurr-ops/oyun-voleybol
-      ref: 0ec952e875067097f33ee3bc0a961b1d20a53859
+      ref: 5d014626e5b2dbe74d21d4e85a243f229ca82255
   oyun_hava_hokeyi:
     git:
       url: https://github.com/taktemurr-ops/oyun-hava-hokeyi
-      ref: 4b3c3b373f272058f372165a54b26d4e1a60c7d7
+      ref: 77b0fc6834ec6cf671e6b0e5860b2407a86dddd1
   oyun_bilardo:
     git:
       url: https://github.com/taktemurr-ops/oyun-bilardo
-      ref: b82348549ddb9db34e459a7cc4c574e218bd6e05
+      ref: 5892fa838efabf3cb4b9c3f1677e7a35f45caa61
   oyun_masa_tenisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-masa-tenisi
-      ref: 23eaaf1577ab96a1fb766ee6d2e4b9e6613e294e
+      ref: 04912726eb6644cb7ced6a59b6b9cbba73da88ee
   oyun_balon_patlatma:
     git:
       url: https://github.com/taktemurr-ops/oyun-balon-patlatma
-      ref: 7fa652f244ee1155622f599fd87a33ea30907497
+      ref: 445edd638281d8e4eabe62181acd67829a5f9bfb
   oyun_meyve_kesme:
     git:
       url: https://github.com/taktemurr-ops/oyun-meyve-kesme
-      ref: faba543102fe6aa2b5347ac87913f685c52a36cd
+      ref: d8e8abd94195db6a52a8b2e9375a23f0863ad6f4
   oyun_kostebek_vurma:
     git:
       url: https://github.com/taktemurr-ops/oyun-kostebek-vurma
-      ref: 09fd16b91cd70dcc0df3f177a0890702fd9119cf
+      ref: e3cfa043a4c6315a64a35987edf227863d15c40c
   oyun_refleks_testi:
     git:
       url: https://github.com/taktemurr-ops/oyun-refleks-testi
-      ref: 471f7e2b212409a588ed21fd1bac3e5735cd40f3
+      ref: 4a2a8f6c0ac05d0f351675351f5ce2cf9e99f36c
   oyun_nisan_antrenmani:
     git:
       url: https://github.com/taktemurr-ops/oyun-nisan-antrenmani
-      ref: b6e2878572d0558ae60990392f265170cff803e6
+      ref: 0ee5a80cde8b8e72ce5b6a19f9a0191cd56e7145
   oyun_atis_galerisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-atis-galerisi
-      ref: c9b5126d870d9f672304345541fa0709ad39b26c
+      ref: 8ca4de87248048bfb203a1515d7649412d777210
   oyun_bicak_firlatma:
     git:
       url: https://github.com/taktemurr-ops/oyun-bicak-firlatma
-      ref: 899a931a9ba783b0f3faec8c7e3e7532acced211
+      ref: 8923b34465981c15c0fe6ceec700539763b934c6
   oyun_kule_kurma:
     git:
       url: https://github.com/taktemurr-ops/oyun-kule-kurma
-      ref: 2461c0e307fc227f804ea6474e38c3e9b888c789
+      ref: b9f9b6d4c4908c142a0bfda9c560d336c81af3e1
   oyun_denge_kulesi:
     git:
       url: https://github.com/taktemurr-ops/oyun-denge-kulesi
-      ref: 2eed7601ef39243450db684c72c3cb98bff9c910
+      ref: 9a1074de862f3a13372c50eec76c2133009d4e5e
   oyun_hiper_gundelik_mekanik_paketi:
     git:
       url: https://github.com/taktemurr-ops/oyun-hiper-gundelik-mekanik-paketi
-      ref: 716d8a54d0a52ddc88b1c12ffa9ad53e304a94f7
+      ref: 030efe4a5bbbba3b17327927ffac9e42a17e65c8
   oyun_balik_tutma:
     git:
       url: https://github.com/taktemurr-ops/oyun-balik-tutma
-      ref: a4df499a6bfaa9acb51f118a8bce8e035e8031e2
+      ref: d6fa0f0b728984c2c663746a11494ddb950e62c6
   oyun_sapan_atisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-sapan-atisi
-      ref: 4a5692c9296fc3e8236265149941a9fec5d020eb
+      ref: 50007c117c6052b5a99e84d773b6655fed43c64e
   oyun_topcu_duellosu:
     git:
       url: https://github.com/taktemurr-ops/oyun-topcu-duellosu
-      ref: 46b4d8fc3fd80c262198f52f5a9dc1097095e627
+      ref: 4084a64068149d128f713b97aea4e01a592cbeec
   oyun_ip_kesme:
     git:
       url: https://github.com/taktemurr-ops/oyun-ip-kesme
-      ref: 14e5a6b981f98ef4c26072c4dddeae1b8d99fbd1
+      ref: 4392aa4bd156d93a13f52c5d38087636e7385a54
   oyun_egik_labirent:
     git:
       url: https://github.com/taktemurr-ops/oyun-egik-labirent
-      ref: 844246801097bf99fcae4f8cc5958c86c217cb6f
+      ref: 95b9e08773d42eefc4391c49cbd1e110958916d7
   oyun_ay_a_inis:
     git:
       url: https://github.com/taktemurr-ops/oyun-ay-a-inis
-      ref: b7a70c872f34a6a3bc98cf7fc90e0db65cb38060
+      ref: 30da87fcafb6a5d62f08df5478eb0991a81fcf9a
   oyun_delik_buyutme:
     git:
       url: https://github.com/taktemurr-ops/oyun-delik-buyutme
-      ref: ff86fd505df41b11ca9ac14f82f1d9b6e7e7a5a1
+      ref: 42f976b33189c2c0ad8458ea569176baf6f14275
   oyun_ustten_yaris:
     git:
       url: https://github.com/taktemurr-ops/oyun-ustten-yaris
-      ref: 95bb526f0e0d523ffe07f0fccf8f35313a18707f
+      ref: 7dd4193ded662b3e76d354aa0effd31818329ca2
   oyun_2b_park_etme:
     git:
       url: https://github.com/taktemurr-ops/oyun-2b-park-etme
-      ref: db5db478b747b8cd88b4cc57d43687241875451d
+      ref: 826d6e89f11b285652d95f678b672d583fba5109
   oyun_alan_kapma:
     git:
       url: https://github.com/taktemurr-ops/oyun-alan-kapma
-      ref: 13a22af1595bf3c6c287209bd12e014ef43d4c95
+      ref: 4c1bf6f0b912015f8a30e5ae75c550d33fd4135c
   oyun_yilan_io:
     git:
       url: https://github.com/taktemurr-ops/oyun-yilan-io
-      ref: fc6a7483588ee17955e46fd264b1948f8fd2268c
+      ref: 66fa59d1cdf30c04dc05a73cc02ec345ddabfe73
   oyun_isik_motoru:
     git:
       url: https://github.com/taktemurr-ops/oyun-isik-motoru
-      ref: 329c7eeeddaef68d3a29f0ec62e429a1da4b5adf
+      ref: 48403f292b7b19a7030a04695593fd4f00706df1
   oyun_bomba_labirenti:
     git:
       url: https://github.com/taktemurr-ops/oyun-bomba-labirenti
-      ref: f582abad3e40323977218c87c48ba98ca3d511a7
+      ref: cd90a041715f963ab4273db1e0a07f9cf0b97fd8
   oyun_kazi_kazi:
     git:
       url: https://github.com/taktemurr-ops/oyun-kazi-kazi
-      ref: 22b38d1f06b4dc5761186b092a7fca8b4b5d12f8
+      ref: 5ae863e9c4afb44efc41f5569d22e5e2789e28e0
   oyun_kaya_dusmesi:
     git:
       url: https://github.com/taktemurr-ops/oyun-kaya-dusmesi
-      ref: 1d28191760f67e1f9f7ce7256f773a2670514170
+      ref: 83ec2fdbf7cd5bd2b5b73f71f3df667acb4d704b
   oyun_yolcu_yonlendirme:
     git:
       url: https://github.com/taktemurr-ops/oyun-yolcu-yonlendirme
-      ref: 14138a7e5c8383e470e166e37f7c182cfe3a9e45
+      ref: a6265dc75f09134db449a25aae5851605ab9dd1e
   oyun_kule_savunmasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-kule-savunmasi
-      ref: 9f55e84ce851e84e12b9f1e160ad5d2d747fdf3f
+      ref: 15ccb9182f941ebcfa46772d1bfa7609ee26aea3
   oyun_kalabalik_kosusu:
     git:
       url: https://github.com/taktemurr-ops/oyun-kalabalik-kosusu
-      ref: 4362dc9ec27c08dd3bbda9e28d134a3743084f29
+      ref: c01351b864029be541d9dc9b46f3e07edfaa2745
   oyun_kriket_vurusu:
     git:
       url: https://github.com/taktemurr-ops/oyun-kriket-vurusu
-      ref: 41d9c66c0d74ba5144780fc6be4c3e80a0645ea2
+      ref: f967404556c85f3eb0a59702414c2dc4400ed963
   oyun_badminton:
     git:
       url: https://github.com/taktemurr-ops/oyun-badminton
-      ref: 862b4bf82a438b3b9469b35be20f4cfad4afbbe0
+      ref: cb3d394cb858a73d43944605c65a9eefc91b801b
   oyun_kabaddi_baskini:
     git:
       url: https://github.com/taktemurr-ops/oyun-kabaddi-baskini
-      ref: 081b4a60fbf024d61b3510191794f0f562ab83d6
+      ref: d06a02dd2c6e7fd940c6b61a84201e177d39cc7e
   oyun_ucurtma_savasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-ucurtma-savasi
-      ref: 44daf1a6d90b5af05761ed7960cbf128f9ab6802
+      ref: 23dab39fa22c19a3e77eaf80a42629c733138fc5
   oyun_tepe_tirmanisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-tepe-tirmanisi
-      ref: 5b2745a4c23edd18de7b004ce2fc4242aa9da65e
+      ref: f9957347f75168bfafebce5ecf28d60ed9c65d58
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -308,7 +308,7 @@ dependency_overrides:
   arcade_motoru:
     git:
       url: https://github.com/taktemurr-ops/arcade-motoru
-      ref: 1a660e92e82da8e5eb1ee8a94d4ff6deaf8630ab
+      ref: c64e87bdc24c8d88aa677218baab29150955b71d
 
 dev_dependencies:
   flutter_test:
