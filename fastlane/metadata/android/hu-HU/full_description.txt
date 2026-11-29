@@ -8,7 +8,7 @@ A(z) Arcade klasszikusok 69 arcade játékot egyesít egy alkalmazásban, saját
 • Labirintusok és riválisok: Területfoglaló, Kígyóaréna, Fénymotorok, Bombalabirintus, Áss mélyre, Kőomlás-bánya, Vándorkalauz, Toronyvédelem
 
 Kiemelt
-• Játékonként 100 000 pálya; a tempó és a nehézség lépésről lépésre nő, és egy MI minden pályát végigjátszik, hogy bizonyítsa: teljesíthető.
+• Játékonként 100 000 pálya.
 • Tíz nehézségi fokozat: nyugodt kezdés, később szakértői kihívások.
 • Két erősítő, pajzs és lassítás, és esély a folytatásra vereség után.
 • Napi és heti pályák, küldetések, eredmények és 33 nyelv.

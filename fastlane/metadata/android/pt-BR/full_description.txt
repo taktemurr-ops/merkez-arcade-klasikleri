@@ -8,7 +8,7 @@ Clássicos Arcade reúne 69 jogos arcade num só app, com nosso design original.
 • Labirintos e rivais: Conquista de Território, Arena das Cobras, Motos de Luz, Labirinto de Bombas, Cave Fundo, Mina de Pedras, Guia dos Andarilhos, Defesa de Torres
 
 Destaques
-• 100.000 níveis por jogo; velocidade e dificuldade sobem passo a passo, e uma IA joga cada nível para provar que dá para vencer.
+• 100.000 níveis por jogo.
 • Dez degraus de dificuldade: fases tranquilas no início, desafios de especialista depois.
 • Dois reforços, escudo e câmera lenta, e chance de continuar após perder.
 • Níveis diários e semanais, missões, conquistas e 33 idiomas.

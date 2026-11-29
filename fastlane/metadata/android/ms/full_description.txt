@@ -8,7 +8,7 @@ Klasik Arked menghimpunkan 69 permainan arked dalam satu aplikasi dengan reka be
 • Labirin dan lawan: Rampas Kawasan, Arena Ular, Motosikal Cahaya, Labirin Bom, Gali Dalam, Lombong Batu Jatuh, Pemandu Pejalan, Pertahanan Menara
 
 Sorotan
-• 100,000 tahap setiap permainan; kelajuan dan kesukaran meningkat beransur-ansur, dan AI memainkan setiap tahap untuk membuktikan ia boleh ditamatkan.
+• 100,000 tahap setiap permainan.
 • Sepuluh peringkat kesukaran: santai pada awal, cabaran pakar kemudian.
 • Dua penggalak, perisai dan gerak perlahan, serta peluang meneruskan selepas kalah.
 • Tahap harian dan mingguan, misi, pencapaian dan 33 bahasa.

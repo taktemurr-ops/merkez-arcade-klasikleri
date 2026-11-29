@@ -8,7 +8,7 @@ Pinagsasama ng Mga Klasikong Arcade ang 69 arcade game sa iisang app, sa sarili 
 • Maze at karibal: Agawan ng Lupa, Arena ng Ahas, Motor ng Liwanag, Maze ng Bomba, Humukay nang Malalim, Minahan ng Bato, Gabay ng Lakad, Depensa ng Tore
 
 Mga tampok
-• 100,000 level bawat laro; tumataas nang paunti-unti ang bilis at hirap, at nilalaro ng AI ang bawat level para patunayang kayang lagpasan.
+• 100,000 level bawat laro.
 • Sampung baitang ng hirap: magaan sa umpisa, hamon para sa eksperto sa huli.
 • Dalawang booster, kalasag at slow motion, at pagkakataong magpatuloy pagkatalo.
 • Araw-araw at lingguhang level, misyon, tagumpay at 33 wika.

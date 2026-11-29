@@ -8,7 +8,7 @@ Classiques d’Arcade réunit 69 jeux d’arcade dans une app, avec notre propre
 • Labyrinthes et rivaux: Conquête de Terrain, Arène des Serpents, Motos de Lumière, Labyrinthe Explosif, Creuse Profond, Mine aux Rochers, Guide des Marcheurs, Défense de Tours
 
 Points forts
-• 100 000 niveaux par jeu ; vitesse et difficulté augmentent pas à pas, et une IA joue chaque niveau pour prouver qu’il est faisable.
+• 100 000 niveaux par jeu.
 • Dix paliers de difficulté : niveaux détendus au début, défis d’expert ensuite.
 • Deux bonus, bouclier et ralenti, et une chance de continuer après la défaite.
 • Niveaux quotidiens et hebdomadaires, missions, succès et 33 langues.

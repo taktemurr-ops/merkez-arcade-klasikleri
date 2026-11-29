@@ -8,7 +8,7 @@ Klasyka arcade łączy 69 gier arcade w jednej aplikacji, z naszym własnym proj
 • Labirynty i rywale: Zdobywanie terenu, Arena węży, Świetlne motocykle, Bombowy labirynt, Kop głęboko, Kopalnia lawin, Przewodnik wędrowców, Obrona wieżami
 
 Najważniejsze
-• 100 000 poziomów w każdej grze; tempo i trudność rosną stopniowo, a SI przechodzi każdy poziom, by udowodnić, że da się go ukończyć.
+• 100 000 poziomów w każdej grze.
 • Dziesięć stopni trudności: spokojny początek, wyzwania dla ekspertów później.
 • Dwa wzmocnienia, tarcza i spowolnienie, oraz szansa kontynuacji po przegranej.
 • Poziomy dzienne i tygodniowe, zadania, osiągnięcia i 33 języki.

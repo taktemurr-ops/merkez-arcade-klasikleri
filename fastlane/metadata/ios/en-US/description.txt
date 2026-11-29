@@ -1,4 +1,4 @@
-Arcade Classics brings 69 arcade games together in one app, with our own original design. Classic arcade, run and jump, sports, skill and reflex, physics and aim, maze and rival games; every game keeps its own progress, missions and achievements.
+Arcade Classics puts 69 games in one place: classics like snake, brick breaker and space shooter, endless runners, sports from mini golf to kabaddi, reflex and aiming games, physics puzzles and mazes with rivals. All the artwork was drawn for this app, and every game keeps its own progress, missions and achievements.
 
 • Classic arcade: Snake, Brick Breaker, Space Shooter, Sky Invaders, Rock Blaster, Paddle Duel, Maze Chase, Garden Centipede, Meteor Defense, Tank Battle, Bullet Storm, Pinball
 • Run and jump: Endless Run, Dino Dash, Skate Rush, Bounce Rush, Flap Away, Paper Glider, Platform Quest, Run & Gun, Road Hopper, Ski Slalom, Spiral Drop, Color Pass, Crowd Run
@@ -8,11 +8,11 @@ Arcade Classics brings 69 arcade games together in one app, with our own origina
 • Mazes and rivals: Land Grab, Snake Arena, Light Cycles, Bomb Maze, Dig Deep, Rockfall Mine, Walker Guide, Tower Defense
 
 Highlights
-• 100,000 levels per game; speed and difficulty rise step by step, and every level is played through by an AI to prove it can be beaten.
-• Ten difficulty steps: relaxed early levels, expert challenges later.
-• Two boosters, shield and slow motion, plus a chance to continue after game over.
-• Daily and weekly levels, missions, achievements and 33 languages.
-• Plays offline on phones, tablets and the web.
-• No gambling, betting or 18+ content; suitable for all ages.
+• 100,000 levels per game. Speed and difficulty build slowly, and a computer playthrough checks that every level can be beaten.
+• Ten difficulty steps: early levels are a warm-up, the last steps are for seasoned players.
+• Shield and slow-motion power-ups, plus a chance to continue after a crash.
+• Daily and weekly levels, missions and achievements; 33 languages.
+• No internet needed. Plays on phones, tablets and the web.
+• No gambling, betting or 18+ content; fine for all ages.
 
-Purchases (such as removing ads) apply to every game in the app.
+Purchases such as ad removal cover every game in the app.

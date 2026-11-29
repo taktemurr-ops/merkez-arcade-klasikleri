@@ -8,7 +8,7 @@ Arkádová klasika spojuje 69 arkádových her v jedné aplikaci s naším vlast
 • Bludiště a soupeři: Zábor území, Hadí aréna, Světelné motorky, Bombové bludiště, Hloubej hluboko, Důl na kámen, Průvodce poutníků, Obrana věžemi
 
 Hlavní přednosti
-• 100 000 úrovní v každé hře; tempo a obtížnost rostou postupně a každou úroveň projde AI, aby se ověřilo, že je hratelná.
+• 100 000 úrovní v každé hře.
 • Deset stupňů obtížnosti: pohodový začátek, později výzvy pro experty.
 • Dvě vylepšení, štít a zpomalení, a šance pokračovat po prohře.
 • Denní a týdenní úrovně, úkoly, úspěchy a 33 jazyků.

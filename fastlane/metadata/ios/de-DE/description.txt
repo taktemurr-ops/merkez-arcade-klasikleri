@@ -8,7 +8,7 @@ Arcade-Klassiker vereint 69 Arcade-Spiele in einer App, mit unserem eigenen Desi
 • Labyrinthe und Rivalen: Landnahme, Schlangenarena, Lichtmotorräder, Bombenlabyrinth, Tief Graben, Steinschlag-Mine, Wanderer-Lotse, Turmverteidigung
 
 Highlights
-• 100.000 Level pro Spiel; Tempo und Schwierigkeit steigen schrittweise, jedes Level wird von einer KI durchgespielt.
+• 100.000 Level pro Spiel.
 • Zehn Schwierigkeitsstufen: entspannt am Anfang, Profi-Herausforderungen später.
 • Zwei Booster, Schild und Zeitlupe, und eine Chance zum Weiterspielen.
 • Tägliche und wöchentliche Level, Aufgaben, Erfolge und 33 Sprachen.

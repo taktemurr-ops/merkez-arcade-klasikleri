@@ -8,7 +8,7 @@ Arkadeklassikere samler 69 arkadespil i én app med vores eget design. Klassisk 
 • Labyrinter og rivaler: Landerobring, Slangearenaen, Lyscykler, Bombelabyrint, Grav dybt, Stenskredsminen, Vandrerguiden, Tårnforsvar
 
 Højdepunkter
-• 100.000 baner pr. spil; tempo og sværhedsgrad stiger trin for trin, og en AI spiller hver bane igennem for at vise, at den kan klares.
+• 100.000 baner pr. spil.
 • Ti sværhedstrin: afslappet start, ekspertudfordringer senere.
 • To boostere, skjold og slowmotion, og en chance for at fortsætte efter nederlag.
 • Daglige og ugentlige baner, opgaver, præstationer og 33 sprog.

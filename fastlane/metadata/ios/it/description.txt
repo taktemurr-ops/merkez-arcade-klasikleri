@@ -8,7 +8,7 @@ Classici Arcade riunisce 69 giochi arcade in un’unica app, con il nostro desig
 • Labirinti e rivali: Conquista il Territorio, Arena dei Serpenti, Moto di Luce, Labirinto Esplosivo, Scava a Fondo, Miniera delle Frane, Guida dei Camminatori, Difesa a Torri
 
 In evidenza
-• 100.000 livelli per gioco; velocità e difficoltà crescono passo dopo passo, e un’IA gioca ogni livello per dimostrare che si può superare.
+• 100.000 livelli per gioco.
 • Dieci gradini di difficoltà: livelli rilassanti all’inizio, sfide da esperti più avanti.
 • Due potenziamenti, scudo e rallentatore, e la possibilità di continuare dopo la sconfitta.
 • Livelli giornalieri e settimanali, missioni, obiettivi e 33 lingue.

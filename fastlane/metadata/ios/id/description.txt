@@ -8,7 +8,7 @@ Klasik Arcade menghimpun 69 game arcade dalam satu aplikasi dengan desain orisin
 • Labirin dan lawan: Rebut Wilayah, Arena Ular, Motor Cahaya, Labirin Bom, Gali Dalam, Tambang Batu Jatuh, Pemandu Pejalan, Pertahanan Menara
 
 Sorotan
-• 100.000 level per game; kecepatan dan kesulitan naik bertahap, dan AI memainkan setiap level untuk membuktikan bisa diselesaikan.
+• 100.000 level per game.
 • Sepuluh tingkat kesulitan: santai di awal, tantangan ahli di akhir.
 • Dua penguat, perisai dan gerak lambat, plus kesempatan melanjutkan setelah kalah.
 • Level harian dan mingguan, misi, pencapaian, dan 33 bahasa.

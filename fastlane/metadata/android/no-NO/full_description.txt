@@ -8,7 +8,7 @@ Arkadeklassikere samler 69 arkadespill i én app med vårt eget design. Klassisk
 • Labyrinter og rivaler: Landerobring, Slangearenaen, Lyssykler, Bombelabyrint, Grav dypt, Steinrasgruva, Vandrerguiden, Tårnforsvar
 
 Høydepunkter
-• 100 000 nivåer per spill; tempo og vanskelighet øker steg for steg, og en KI spiller gjennom hvert nivå for å vise at det kan klares.
+• 100 000 nivåer per spill.
 • Ti vanskelighetstrinn: avslappet start, ekspertutfordringer senere.
 • To boostere, skjold og sakte film, og en sjanse til å fortsette etter tap.
 • Daglige og ukentlige nivåer, oppdrag, prestasjoner og 33 språk.

@@ -8,7 +8,7 @@ Clasice arcade reunește 69 jocuri arcade într-o aplicație, cu designul nostru
 • Labirinturi și rivali: Cucerirea terenului, Arena șerpilor, Motociclete de lumină, Labirintul cu bombe, Sapă adânc, Mina cu bolovani, Ghidul drumeților, Apărarea turnurilor
 
 Puncte forte
-• 100.000 de niveluri pe joc; viteza și dificultatea cresc treptat, iar o IA joacă fiecare nivel pentru a dovedi că poate fi trecut.
+• 100.000 de niveluri pe joc.
 • Zece trepte de dificultate: niveluri relaxante la început, provocări de expert mai târziu.
 • Două bonusuri, scut și încetinire, plus șansa de a continua după înfrângere.
 • Niveluri zilnice și săptămânale, misiuni, realizări și 33 de limbi.

@@ -8,7 +8,7 @@ Arcadeklassiekers bundelt 69 arcadespellen in één app, met ons eigen ontwerp. 
 • Doolhoven en rivalen: Landjacht, Slangenarena, Lichtmotoren, Bommendoolhof, Diep Graven, Rotsvalmijn, Wandelgids, Torenverdediging
 
 Hoogtepunten
-• 100.000 levels per spel; tempo en moeilijkheid stijgen stap voor stap, en een AI speelt elk level uit om te bewijzen dat het haalbaar is.
+• 100.000 levels per spel.
 • Tien moeilijkheidstreden: ontspannen begin, later uitdagingen voor experts.
 • Twee boosters, schild en slow motion, plus een kans om door te gaan na verlies.
 • Dagelijkse en wekelijkse levels, opdrachten, prestaties en 33 talen.
