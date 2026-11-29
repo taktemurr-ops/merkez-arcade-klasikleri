@@ -68,6 +68,7 @@ import 'package:oyun_yilan/oyun_yilan.dart';
 import 'package:oyun_yilan_io/oyun_yilan_io.dart';
 import 'package:oyun_yol_gecme/oyun_yol_gecme.dart';
 import 'package:oyun_yolcu_yonlendirme/oyun_yolcu_yonlendirme.dart';
+import 'package:oyun_mahalle_futbolu/oyun_mahalle_futbolu.dart';
 import 'package:studio_core/app/approved_hub.dart';
 import 'package:studio_core/app/hub.dart';
 
@@ -221,10 +222,12 @@ final hubConfig = HubConfig(
     kayaConfig,
     yolcuConfig,
     savunmaConfig,
+    mahalleFutboluConfig,
   ],
   starters: ['oyun-tugla-kirma', 'oyun-sonsuz-kosu', 'oyun-meyve-kesme'],
   groups: [],
   covers: const {
+    'oyun-mahalle-futbolu': GameCover('ek6street'),
     'oyun-2b-park-etme': GameCover('a-park'),
     'oyun-alan-kapma': GameCover('a-alan'),
     'oyun-asteroit': GameCover('a-asteroit'),
@@ -407,7 +410,7 @@ final hubConfig = HubConfig(
           'Thể thao',
           'Sports',
         ],
-        ids: ['oyun-mini-golf', 'oyun-bowling', 'oyun-basketbol-atisi', 'oyun-penalti-atisi', 'oyun-dart', 'oyun-okculuk', 'oyun-parmak-futbolu', 'oyun-tenis', 'oyun-voleybol', 'oyun-hava-hokeyi', 'oyun-bilardo', 'oyun-masa-tenisi', 'oyun-kriket-vurusu', 'oyun-badminton', 'oyun-kabaddi-baskini']),
+        ids: ['oyun-mini-golf', 'oyun-bowling', 'oyun-basketbol-atisi', 'oyun-penalti-atisi', 'oyun-dart', 'oyun-okculuk', 'oyun-parmak-futbolu', 'oyun-tenis', 'oyun-voleybol', 'oyun-hava-hokeyi', 'oyun-bilardo', 'oyun-masa-tenisi', 'oyun-kriket-vurusu', 'oyun-badminton', 'oyun-mahalle-futbolu', 'oyun-kabaddi-baskini']),
     HubSection(
         title: [
           'Beceri ve refleks',

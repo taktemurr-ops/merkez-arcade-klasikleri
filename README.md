@@ -1,6 +1,6 @@
 # Arcade Klasikleri · Arcade Classics (merkez-arcade-klasikleri)
 
-Arcade ailesinin **merkez uygulaması**: 69 oyunu tek mağaza uygulamasında toplar. Her oyun kendi deposundadır; ortak motor [arcade-motoru](https://github.com/taktemurr-ops/arcade-motoru), ortak çekirdek [studio-core](https://github.com/taktemurr-ops/studio-core). Hava hokeyi, bilardo, masa tenisi ve blok kule dengesi başka ailelerle paylaşılan oyunlardır.
+Arcade ailesinin **merkez uygulaması**: 70 oyunu tek mağaza uygulamasında toplar. Her oyun kendi deposundadır; ortak motor [arcade-motoru](https://github.com/taktemurr-ops/arcade-motoru), ortak çekirdek [studio-core](https://github.com/taktemurr-ops/studio-core). Hava hokeyi, bilardo, masa tenisi ve blok kule dengesi başka ailelerle paylaşılan oyunlardır.
 
 | Oyun | Depo |
 |---|---|
@@ -43,6 +43,7 @@ Arcade ailesinin **merkez uygulaması**: 69 oyunu tek mağaza uygulamasında top
 | Masa Tenisi | [oyun-masa-tenisi](https://github.com/taktemurr-ops/oyun-masa-tenisi) |
 | Kriket Vuruşu | [oyun-kriket-vurusu](https://github.com/taktemurr-ops/oyun-kriket-vurusu) |
 | Badminton | [oyun-badminton](https://github.com/taktemurr-ops/oyun-badminton) |
+| Mahalle Futbolu | [oyun-mahalle-futbolu](https://github.com/taktemurr-ops/oyun-mahalle-futbolu) |
 | Kabaddi Baskını | [oyun-kabaddi-baskini](https://github.com/taktemurr-ops/oyun-kabaddi-baskini) |
 | Balon Patlatma | [oyun-balon-patlatma](https://github.com/taktemurr-ops/oyun-balon-patlatma) |
 | Meyve Kesme | [oyun-meyve-kesme](https://github.com/taktemurr-ops/oyun-meyve-kesme) |

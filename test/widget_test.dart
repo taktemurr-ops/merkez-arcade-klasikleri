@@ -44,6 +44,7 @@ void main() {
       'oyun-masa-tenisi',
       'oyun-kriket-vurusu',
       'oyun-badminton',
+      'oyun-mahalle-futbolu',
       'oyun-kabaddi-baskini',
       'oyun-balon-patlatma',
       'oyun-meyve-kesme',

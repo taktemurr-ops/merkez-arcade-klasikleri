@@ -1,8 +1,8 @@
-Arcade Klasikleri 69 oyunu bir araya getiriyor: yılan, tuğla kırma ve uzay atışı gibi klasikler, sonsuz koşular, mini golften kabaddiye spor oyunları, refleks ve nişan oyunları, fizik bulmacaları ve rakipli labirentler. Grafiklerin hepsi bu uygulama için çizildi; her oyunun ilerlemesi, görevleri ve başarımları ayrı tutulur.
+Arcade Klasikleri 70 oyunu bir araya getiriyor: yılan, tuğla kırma ve uzay atışı gibi klasikler, sonsuz koşular, mini golften kabaddiye spor oyunları, refleks ve nişan oyunları, fizik bulmacaları ve rakipli labirentler. Grafiklerin hepsi bu uygulama için çizildi; her oyunun ilerlemesi, görevleri ve başarımları ayrı tutulur.
 
 • Klasik arcade: Yılan, Tuğla Kırma, Uzay Atışı, Uzay İstilacıları, Asteroit Avcısı, Raket Düellosu, Labirent Kovalamaca, Kırkayak, Göktaşı Savunması, Tank Savaşı, Mermi Yağmuru, Pinbol
 • Koş ve zıpla: Sonsuz Koşu, Dinozor Koşusu, Kaykay Koşusu, Sonsuz Zıplama, Kanat Çırpma, Kâğıt Uçak, Platform Macerası, Koş ve Ateş Et, Yol Geçme, Kayak Slalom, Helezon Düşüş, Renk Geçişi, Kalabalık Koşusu
-• Spor: Mini Golf, Bowling, Basketbol Atışı, Penaltı Atışı, Dart, Okçuluk, Parmak Futbolu, Tenis, Plaj Voleybolu, Hava Hokeyi, Bilardo, Masa Tenisi, Kriket Vuruşu, Badminton, Kabaddi Baskını
+• Spor: Mini Golf, Bowling, Basketbol Atışı, Penaltı Atışı, Dart, Okçuluk, Parmak Futbolu, Tenis, Plaj Voleybolu, Hava Hokeyi, Bilardo, Masa Tenisi, Kriket Vuruşu, Badminton, Mahalle Futbolu, Kabaddi Baskını
 • Beceri ve refleks: Balon Patlatma, Meyve Kesme, Köstebek Vurma, Refleks Testi, Nişan Antrenmanı, Atış Galerisi, Bıçak Fırlatma, Kule Kurma, Denge Kulesi, Tek Dokunuş Paketi, Balık Tutma, Uçurtma Savaşı
 • Fizik ve nişan: Sapan Atışı, Topçu Düellosu, İp Kesme, Eğik Labirent, Ay’a İniş, Delik Büyütme, Üstten Yarış, 2B Park Etme, Tepe Tırmanışı
 • Labirent ve rakipler: Alan Kapma, Yılan Arenası, Işık Motoru, Bomba Labirenti, Kazı Kazı, Kaya Düşmesi, Yolcu Yönlendirme, Kule Savunması
