@@ -282,7 +282,7 @@ dependencies:
   oyun_mahalle_futbolu:
     git:
       url: https://github.com/taktemurr-ops/oyun-mahalle-futbolu
-      ref: 7ce5936f908ac7235d455dbe2229f677444d0deb
+      ref: b45a905e3b4aee95a377d983459b1e25a6925265
   oyun_kabaddi_baskini:
     git:
       url: https://github.com/taktemurr-ops/oyun-kabaddi-baskini
@@ -312,7 +312,7 @@ dependency_overrides:
   arcade_motoru:
     git:
       url: https://github.com/taktemurr-ops/arcade-motoru
-      ref: a589d7df9f89177b46905f2463dddd8f5bea6789
+      ref: eeb1e33f6d12f0ec3513f51ff624fdf4af1a960b
 
 dev_dependencies:
   flutter_test:
