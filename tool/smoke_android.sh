@@ -42,6 +42,8 @@ infra() {
   echo "--- journal (oomd/kill/coredump) ---"
   sudo -n journalctl --no-pager --since "-15min" 2>/dev/null | grep -iE "oomd|oom|kill|qemu|emulator|coredump|segv|abrt" | tail -30 || true
   sudo -n coredumpctl --no-pager list 2>/dev/null | tail -5 || true
+  sudo -n coredumpctl --no-pager info -1 2>/dev/null | grep -vE "^\s*$" | head -70 || true
+  if command -v gdb >/dev/null; then sudo -n timeout 120 coredumpctl --no-pager debug -1 --debugger-arguments="-batch -ex 'thread apply all bt 12' " 2>/dev/null | grep -E "^#|^Thread .*SIG|received signal" | head -60 || true; fi
   cat /proc/pressure/memory /proc/pressure/cpu 2>/dev/null || true
   echo "--- emülatör çökme dökümleri ---"
   find /tmp/android-runner "$HOME/.android" -maxdepth 4 \( -name "*.dmp" -o -name "*crash*" -o -name "*.log" \) -mmin -60 2>/dev/null | head -20 || true
