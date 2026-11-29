@@ -39,6 +39,10 @@ infra() {
   echo "--- emülatör süreci ---"; pgrep -af "qemu-system|emulator" | cut -c1-220 || echo "emülatör süreci yok"
   echo "--- dmesg (segfault/trap/kvm) ---"
   sudo -n dmesg -T 2>/dev/null | grep -iE "segfault|trap|general protection|killed|oom|qemu|kvm" | tail -20 || true
+  echo "--- journal (oomd/kill/coredump) ---"
+  sudo -n journalctl --no-pager --since "-15min" 2>/dev/null | grep -iE "oomd|oom|kill|qemu|emulator|coredump|segv|abrt" | tail -30 || true
+  sudo -n coredumpctl --no-pager list 2>/dev/null | tail -5 || true
+  cat /proc/pressure/memory /proc/pressure/cpu 2>/dev/null || true
   echo "--- emülatör çökme dökümleri ---"
   find /tmp/android-runner "$HOME/.android" -maxdepth 4 \( -name "*.dmp" -o -name "*crash*" -o -name "*.log" \) -mmin -60 2>/dev/null | head -20 || true
   echo "infra" > "smoke/$NAME-result.txt"

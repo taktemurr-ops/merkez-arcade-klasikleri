@@ -30,7 +30,7 @@ jobs:
       fail-fast: false
       matrix:
         profile: [pixel_7]
-        audio: ["-gpu swiftshader_indirect -noaudio -show-kernel", "-gpu guest -noaudio -show-kernel"]
+        audio: ["-gpu swiftshader_indirect -noaudio"]
         include:
           - profile: pixel_7
             wm: "720x1600@280"
