@@ -154,7 +154,7 @@ dependencies:
   oyun_bilardo:
     git:
       url: https://github.com/taktemurr-ops/oyun-bilardo
-      ref: b0c0b3d403ffc5c3c860cc47210b0a2a40090977
+      ref: 1f5c46c8e9dbbe91149f49b82e72c400b1fe7d76
   oyun_masa_tenisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-masa-tenisi
@@ -308,7 +308,7 @@ dependency_overrides:
   arcade_motoru:
     git:
       url: https://github.com/taktemurr-ops/arcade-motoru
-      ref: 8961996015fa5345392e7fedfb4ee9f7741880f3
+      ref: 6b7cc40c1a9ebc34279dfc262fd73c5784358b5e
 
 dev_dependencies:
   flutter_test:
