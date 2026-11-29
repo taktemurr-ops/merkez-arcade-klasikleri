@@ -30,11 +30,8 @@ jobs:
       fail-fast: false
       matrix:
         profile: [pixel_7]
-        audio: ["-gpu swiftshader_indirect -noaudio"]
+        audio: ["-gpu swiftshader_indirect -noaudio", "-gpu swiftshader_indirect -noaudio -skin 720x1600"]
         rep: [1, 2, 3]
-        include:
-          - profile: pixel_7
-            wm: "720x1600@280"
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
