@@ -31,6 +31,7 @@ jobs:
       matrix:
         profile: [pixel_7]
         audio: ["-gpu swiftshader_indirect -noaudio"]
+        rep: [1, 2, 3]
         include:
           - profile: pixel_7
             wm: "720x1600@280"
