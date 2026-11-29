@@ -30,7 +30,7 @@ jobs:
       fail-fast: false
       matrix:
         profile: [pixel_7]
-        audio: ["-noaudio", ""]
+        audio: ["-gpu swiftshader_indirect -noaudio -show-kernel", "-gpu guest -noaudio -show-kernel"]
         include:
           - profile: pixel_7
             wm: "720x1600@280"
@@ -99,7 +99,7 @@ jobs:
           heap-size: 576M
           disk-size: 6G
           emulator-boot-timeout: 600
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot ${{ matrix.audio }} -no-boot-anim -camera-back none -feature -Vulkan
+          emulator-options: -no-window ${{ matrix.audio }} -no-snapshot -no-boot-anim -camera-back none -feature -Vulkan
           disable-animations: true
           script: bash tool/smoke_android.sh ${{ matrix.profile }}
       # smoke-fix-2911: yalnız altyapı aksaklığı (çıkış 2 / sonuç yazılmadı) yeniden
@@ -135,7 +135,7 @@ jobs:
           heap-size: 576M
           disk-size: 6G
           emulator-boot-timeout: 600
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot ${{ matrix.audio }} -no-boot-anim -camera-back none -feature -Vulkan
+          emulator-options: -no-window ${{ matrix.audio }} -no-snapshot -no-boot-anim -camera-back none -feature -Vulkan
           disable-animations: true
           script: bash tool/smoke_android.sh ${{ matrix.profile }}-retry
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
