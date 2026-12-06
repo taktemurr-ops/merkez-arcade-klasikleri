@@ -9,6 +9,7 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:merkez_arcade_klasikleri/main.dart' as hub;
@@ -54,6 +55,22 @@ void _log(String line) {
   print(line);
 }
 
+/// Son yakalanan hatanın yığın izinden ilk birkaç uygulama/paket satırı.
+String _lastStack = '';
+
+String _frames(StackTrace? st) {
+  if (st == null) return '';
+  final out = <String>[];
+  for (final l in '$st'.split('\n')) {
+    if (!l.contains('package:') || l.contains('package:flutter/') || l.contains('package:flutter_test/') || l.contains('package:stack_trace')) continue;
+    out.add(l.replaceFirst(RegExp(r'^#\d+\s+'), '').trim());
+    if (out.length >= 4) break;
+  }
+  return out.join(' <- ');
+}
+
+final _shotKey = GlobalKey();
+
 class _Run {
   final WidgetTester t;
   final String id;
@@ -66,7 +83,9 @@ class _Run {
     if (e == null || e is MissingPluginException) return;
     if (e is PlatformException) return;
     final msg = '$e'.replaceAll('\n', ' ');
-    issues.add('$step: istisna: ${msg.length > 400 ? msg.substring(0, 400) : msg}');
+    final at = _lastStack.isEmpty ? '' : ' @ $_lastStack';
+    _lastStack = '';
+    issues.add('$step: istisna: ${msg.length > 300 ? msg.substring(0, 300) : msg}$at');
   }
 
   void issue(String step, String what) => issues.add('$step: $what');
@@ -159,6 +178,39 @@ class _Run {
     return ms;
   }
 
+  /// Oyun alanı çizildi mi: küçük bir görüntüde renk çeşitliliği ve parlaklık.
+  Future<void> drawn(String step) async {
+    final b = _shotKey.currentContext?.findRenderObject();
+    if (b is! RenderRepaintBoundary) return;
+    final stats = await t.runAsync(() async {
+      final img = await b.toImage(pixelRatio: 0.12);
+      final data = await img.toByteData();
+      if (data == null) return null;
+      final px = data.lengthInBytes ~/ 4;
+      // Üst çubuk (ilk %15) dışındaki alan.
+      final w = img.width;
+      final start = (img.height * 0.15).floor() * w;
+      double sum = 0, sq = 0;
+      var n = 0;
+      for (var i = start; i < px; i++) {
+        final r = data.getUint8(i * 4), g = data.getUint8(i * 4 + 1), bl = data.getUint8(i * 4 + 2);
+        final y = 0.2126 * r + 0.7152 * g + 0.0722 * bl;
+        sum += y;
+        sq += y * y;
+        n++;
+      }
+      if (n == 0) return null;
+      final mean = sum / n;
+      return (mean, math.sqrt(math.max(0, sq / n - mean * mean)));
+    });
+    if (stats == null) return;
+    final (mean, sd) = stats;
+    lum = '${mean.toStringAsFixed(0)}/${sd.toStringAsFixed(1)}';
+    if (sd < 3) issue(step, 'oyun alanı tek renk (çizilmemiş olabilir) parlaklık=$lum');
+  }
+
+  String lum = '-';
+
   /// Duraklat düğmesi → duraklatma penceresi → Devam et.
   Future<void> pauseResume(String step, {bool backKey = false}) async {
     if (play.evaluate().isEmpty) return;
@@ -209,7 +261,8 @@ class _Run {
       await t.pump(const Duration(milliseconds: 90));
       check('$step #$i');
       if (i % 5 == 4) {
-        await settle(ms: 40, pumps: 3);
+        // Oyun zamanı da ilerlesin (çarpışma, düşme, süre, rakip hamlesi).
+        await settle(ms: 40, pumps: 8);
         check('$step #$i');
         if (play.evaluate().isNotEmpty) closePopups();
       }
@@ -248,7 +301,14 @@ void main() {
       final design = rdDesignFor(cfg.hubId)!;
       final style = rdLookStyle(design, look.approvedStyle);
       final theme = buildStudioTheme(style.look);
-      await tester.pumpWidget(StudioLookScope(
+      final origOnError = FlutterError.onError;
+      FlutterError.onError = (d) {
+        _lastStack = _frames(d.stack);
+        origOnError?.call(d);
+      };
+      await tester.pumpWidget(RepaintBoundary(
+        key: _shotKey,
+        child: StudioLookScope(
         look: style.look,
         child: MaterialApp(
           debugShowCheckedModeBanner: false,
@@ -258,7 +318,7 @@ void main() {
           locale: const Locale('tr'),
           home: ApprovedHubShell(hub: cfg, style: style, services: s, lang: 'tr'),
         ),
-      ));
+      )));
       await run.settle(ms: 300);
       tester.takeException();
       final ctx = tester.element(find.byKey(const ValueKey('rd-shell')));
@@ -294,9 +354,10 @@ void main() {
             loadMs = await run.load('oyun', sw);
             if (loadMs >= 0) {
               run.texts('oyun');
+              await run.drawn('ilk kare');
               await run.pauseResume('duraklat');
               await run.pauseResume('geri tuşu', backKey: true);
-              await run.poke('dokunuş', 28);
+              await run.poke('dokunuş', 40);
               // 4. Turu bitir (oyun dokunuşlarla bitmediyse)
               if (run.play.evaluate().isNotEmpty) {
                 run.closePopups();
@@ -387,8 +448,9 @@ void main() {
       await tester.pumpWidget(const SizedBox());
       await run.settle(ms: 50, pumps: 2);
       tester.takeException();
+      FlutterError.onError = origOnError;
       if (run.issues.isEmpty) {
-        _log('DUMAN|${g.gameId}|TAMAM|yukleme=$loadMs');
+        _log('DUMAN|${g.gameId}|TAMAM|yukleme=$loadMs|parlaklik=${run.lum}');
       } else {
         for (final i in run.issues) {
           _log('DUMAN|${g.gameId}|SORUN|$i');
