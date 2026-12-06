@@ -1,2 +1,2 @@
 PINS=studio_core=a369658,arcade_motoru=b02da67
-ONLY=oyun-refleks-testi,oyun-kaykay-sorf-kosusu,oyun-yilan
+ONLY=

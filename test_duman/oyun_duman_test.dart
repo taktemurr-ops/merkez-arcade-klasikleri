@@ -281,7 +281,12 @@ class _Run {
   Future<void> poke(String step, int n) async {
     final r = math.Random(id.hashCode);
     for (var i = 0; i < n; i++) {
-      if (play.evaluate().isEmpty) return;
+      // Tur bittiyse (oyun sayfası kapanıyor/sonuç geliyor) dokunuş durur:
+      // sonuç sayfasındaki düğmelere rastgele basılmasın.
+      final pe = play.evaluate();
+      if (pe.isEmpty || result.evaluate().isNotEmpty) return;
+      final route = ModalRoute.of(pe.first);
+      if (route == null || !route.isActive) return;
       final rect = t.getRect(play.first);
       final p = Offset(rect.left + rect.width * (0.06 + 0.88 * r.nextDouble()), rect.top + rect.height * (0.16 + 0.80 * r.nextDouble()));
       if (i % 4 == 3) {
