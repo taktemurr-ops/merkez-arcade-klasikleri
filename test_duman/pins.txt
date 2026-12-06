@@ -1,0 +1,2 @@
+PINS=studio_core=027967a,arcade_motoru=15be134
+ONLY=
