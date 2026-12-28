@@ -312,7 +312,7 @@ dependency_overrides:
   arcade_motoru:
     git:
       url: https://github.com/taktemurr-ops/arcade-motoru
-      ref: 9b1d6475e54e8866695cdd58906a1a14e011cced
+      ref: 6f83d07d5aa966ed529141a9d190eb9cc2241479
 
 dev_dependencies:
   flutter_test:
