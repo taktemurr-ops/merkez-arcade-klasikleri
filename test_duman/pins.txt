@@ -1,2 +1,2 @@
-PINS=studio_core=d44723f,arcade_motoru=6f83d07
+PINS=studio_core=b7ad3f0,arcade_motoru=6f83d07
 ONLY=
